@@ -1,0 +1,358 @@
+[
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_make_notification.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_make_notification.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_edittext.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\edittext.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_singlerow.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\singlerow.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_student.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_student.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_selectionbox.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\selectionbox.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_faculty_notification.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_faculty_notification.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_slide1.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\slide1.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_image.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxhdpi\\image.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_image_foreground.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\image_foreground.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\raw_lottieanimation.json.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\raw\\lottieanimation.json"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_faculty_attendance.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_faculty_attendance.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_usernameicon.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\usernameicon.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_student.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\student.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_message.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\message.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_image.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxxhdpi\\image.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_selection.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_selection.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_textviewstyle.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\textviewstyle.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_image_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-mdpi\\image_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_background2.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\background2.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_immigration.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\immigration.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-v24_students.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable-v24\\students.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-anydpi-v26_image.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-anydpi-v26\\image.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_attendance.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_attendance.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_image_foreground.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\image_foreground.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_phone_o_t_p_verification.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_phone_o_t_p_verification.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_notification_icon.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\notification_icon.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_image.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xhdpi\\image.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_card.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\card.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_faculty_profile.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_faculty_profile.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_launcher_background.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_backarrow.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\backarrow.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_image.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-mdpi\\image.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_image_foreground.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\image_foreground.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_main.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_mainbox.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\mainbox.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_circular_progress_bar.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\circular_progress_bar.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_detailed_notification_student.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_detailed_notification_student.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_attendance.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\attendance.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_navigation.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\navigation.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-anydpi-v26_image_round.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-anydpi-v26\\image_round.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_memo.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\memo.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-v24_studenthomepage.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable-v24\\studenthomepage.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_notification.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\notification.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_home.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\home.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_detailed_notification.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_detailed_notification.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_teachers.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\teachers.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_image_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xhdpi\\image_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_calender.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\calender.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_login.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_background3.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\background3.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_image_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxhdpi\\image_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_payment.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\payment.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_profiles.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\profiles.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_profile.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_circle_shape.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\circle_shape.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_notification_row.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\notification_row.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_image_foreground.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\image_foreground.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_image_background.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\image_background.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_image_foreground.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\image_foreground.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_image_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-hdpi\\image_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_slide3.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\slide3.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_payment.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_payment.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_slide2.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\slide2.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_student_home_page.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_student_home_page.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_faculty.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_faculty.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_faculty_home_page.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_faculty_home_page.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_dropdownmenu.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\dropdownmenu.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_image_foreground.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\image_foreground.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_notification.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_notification.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_lockicon.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\lockicon.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_image_foreground.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\image_foreground.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_image.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-hdpi\\image.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable_googleicon.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\drawable\\googleicon.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_image_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xxxhdpi\\image_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_faculty_o_t_p_verify.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_faculty_o_t_p_verify.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_detailed_report.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\layout\\activity_detailed_report.xml"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "D:\\RegisterLoginUI\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "D:\\RegisterLoginUI\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "D:\\RegisterLoginUI\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+    }
+]
